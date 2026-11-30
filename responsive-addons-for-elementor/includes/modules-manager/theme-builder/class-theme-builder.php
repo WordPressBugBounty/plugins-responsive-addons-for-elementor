@@ -132,6 +132,7 @@ class Theme_Builder {
 			if ( method_exists( $elementor->frontend, 'enqueue_styles' ) ) {
 				$elementor->frontend->enqueue_styles();
 			}
+
 			wp_add_inline_style(
 				'elementor-frontend',
 				'header.site-header.rael-theme-builder-header { max-width: 100%; }'

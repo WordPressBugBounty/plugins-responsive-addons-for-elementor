@@ -2,10 +2,10 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Responsive Addons for Elementor 2.2.2\n"
+"Project-Id-Version: Responsive Addons for Elementor 2.2.4\n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/responsive-addons-for-elementor\n"
-"POT-Creation-Date: 2026-07-17 11:00:23+00:00\n"
+"POT-Creation-Date: 2026-11-30 10:07:24+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -61,8 +61,8 @@ msgstr ""
 
 #: admin/class-responsive-addons-for-elementor-admin-settings.php:72
 #: admin/class-responsive-addons-for-elementor-admin-settings.php:116
-#: includes/class-responsive-addons-for-elementor.php:1909
-#: includes/class-responsive-addons-for-elementor.php:2896
+#: includes/class-responsive-addons-for-elementor.php:1975
+#: includes/class-responsive-addons-for-elementor.php:2958
 msgid "Unauthorized"
 msgstr ""
 
@@ -167,12 +167,12 @@ msgstr ""
 
 #: admin/classes/class-responsive-addons-for-elementor-theme-builder-admin.php:344
 #: admin/classes/class-responsive-addons-for-elementor-theme-builder-admin.php:345
-#: includes/class-responsive-addons-for-elementor.php:1810
-#: includes/class-responsive-addons-for-elementor.php:1811
-#: includes/class-responsive-addons-for-elementor.php:2295
-#: includes/class-responsive-addons-for-elementor.php:2296
-#: includes/class-responsive-addons-for-elementor.php:2304
-#: includes/class-responsive-addons-for-elementor.php:2305
+#: includes/class-responsive-addons-for-elementor.php:1876
+#: includes/class-responsive-addons-for-elementor.php:1877
+#: includes/class-responsive-addons-for-elementor.php:2357
+#: includes/class-responsive-addons-for-elementor.php:2358
+#: includes/class-responsive-addons-for-elementor.php:2366
+#: includes/class-responsive-addons-for-elementor.php:2367
 msgid "Theme Builder"
 msgstr ""
 
@@ -643,9 +643,6 @@ msgstr ""
 #: ext/class-rael-animations.php:344 ext/class-rael-animations.php:433
 #: ext/class-rael-animations.php:521 ext/class-rael-animations.php:662
 #: ext/class-rael-animations.php:717
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:325
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:338
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:381
 msgid "Viewport"
 msgstr ""
 
@@ -788,8 +785,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:719
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2943
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:472
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:200
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:850
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:812
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:700
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:1217
@@ -923,8 +918,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:1749
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:645
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2947
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:204
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:854
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:816
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:704
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:1221
@@ -1053,8 +1046,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:695
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2951
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:473
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:208
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:858
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:820
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:708
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:1225
@@ -1168,7 +1159,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:1261
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:643
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:723
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:364
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-one-page-navigation.php:295
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-post-carousel.php:308
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-price-box.php:647
@@ -1200,7 +1190,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:893
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:1269
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:647
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:363
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-one-page-navigation.php:299
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-post-carousel.php:312
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-price-box.php:648
@@ -1246,7 +1235,6 @@ msgid "Mobile Portrait"
 msgstr ""
 
 #: ext/class-rael-animations.php:708
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:376
 msgid "Effects Relative To"
 msgstr ""
 
@@ -1271,7 +1259,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2236
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2410
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2531
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:475
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:808
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:300
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:316
@@ -1302,7 +1289,6 @@ msgid "Default"
 msgstr ""
 
 #: ext/class-rael-animations.php:718
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:382
 msgid "Entire Page"
 msgstr ""
 
@@ -1363,7 +1349,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:547
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:846
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:1045
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:672
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:648
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:911
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:1956
@@ -1566,7 +1551,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2237
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2411
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2532
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:227
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-posts.php:921
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-price-box.php:366
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-pricing-table.php:178
@@ -1612,8 +1596,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-icon-box.php:1471
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:566
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:624
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:690
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:743
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-offcanvas.php:1356
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-stacking-cards.php:870
 msgid "Opacity"
@@ -1930,7 +1912,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:533
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:949
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:1114
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:800
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:338
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:832
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:875
@@ -2067,7 +2048,7 @@ msgid ""
 "more?"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:274
+#: includes/class-responsive-addons-for-elementor.php:276
 msgid ""
 "Responsive Elementor Addons(old) plugin is being deprecated and relaunched "
 "as Responsive Addons for Elementor(new) to meet the Elementor's copyright "
@@ -2077,38 +2058,38 @@ msgid ""
 "interrupt the migration process."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:276
+#: includes/class-responsive-addons-for-elementor.php:278
 msgid "Migrate"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:287
+#: includes/class-responsive-addons-for-elementor.php:289
 msgid "Responsive Addons for Elementor Migration Update"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:287
+#: includes/class-responsive-addons-for-elementor.php:289
 msgid ""
 " - The database migration process from Responsive Elementor Addons(old) to "
 "Responsive Addons for Elementor(new) is complete. Thank you for migrating "
 "to the latest plugin! Please refresh the window."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:295
+#: includes/class-responsive-addons-for-elementor.php:297
 msgid ""
 "The latest version for Responsive Addons for Elementor(new) plugin is "
 "installed successfully!"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:296
+#: includes/class-responsive-addons-for-elementor.php:298
 msgid ""
 "Encountering issues after migrating to the new plugin? We have collected "
 "the fixes for troubleshooting common issues. "
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:296
+#: includes/class-responsive-addons-for-elementor.php:298
 msgid "Open a ticket"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:307
+#: includes/class-responsive-addons-for-elementor.php:309
 msgid ""
 "Responsive Elementor Addons(old) plugin is being deprecated and relaunched "
 "as Responsive Addons for Elementor(new) to meet the Elementor's copyright "
@@ -2117,19 +2098,19 @@ msgid ""
 "plugin."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:333
+#: includes/class-responsive-addons-for-elementor.php:335
 msgid "Nonce verification failed"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:342
+#: includes/class-responsive-addons-for-elementor.php:344
 msgid "Invalid widget ID"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:384
+#: includes/class-responsive-addons-for-elementor.php:386
 msgid "Unable to load widget settings"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:718
+#: includes/class-responsive-addons-for-elementor.php:720
 msgid ""
 "We're migrating your existing designs from Responsive Elementor Addons(old) "
 "plugin to Responsive Addons for Elementor(new). This will deactivate the "
@@ -2138,23 +2119,23 @@ msgid ""
 "process."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:723
+#: includes/class-responsive-addons-for-elementor.php:725
 msgid ""
 "I confirm that I’ve taken a backup of my website and start the migration "
 "process."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:725
+#: includes/class-responsive-addons-for-elementor.php:727
 msgid "Start Migration"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:804
+#: includes/class-responsive-addons-for-elementor.php:806
 msgid ""
 "Hello! Seems like you have used Responsive Addons for Elementor plugin to "
 "build this website — Thanks a ton!"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:805
+#: includes/class-responsive-addons-for-elementor.php:807
 msgid ""
 "Could you please do us a BIG favor and give it a 5-star rating on "
 "WordPress? This would boost our motivation and help other users make a "
@@ -2162,32 +2143,54 @@ msgid ""
 "plugin."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:806
+#: includes/class-responsive-addons-for-elementor.php:808
 msgid "Ok, you deserve it"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:807
+#: includes/class-responsive-addons-for-elementor.php:809
 msgid "Nope, maybe later"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:808
+#: includes/class-responsive-addons-for-elementor.php:810
 msgid "I already did"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:949
+#: includes/class-responsive-addons-for-elementor.php:839
+msgid "Responsive Addons for Elementor logo"
+msgstr ""
+
+#: includes/class-responsive-addons-for-elementor.php:841
+msgid "Responsive Addons For Elementor is being deprecated."
+msgstr ""
+
+#: includes/class-responsive-addons-for-elementor.php:842
+msgid ""
+"Many of the widgets and features from this plugin are now available in "
+"Elementor. We're therefore retiring Responsive Addons For Elementor."
+msgstr ""
+
+#: includes/class-responsive-addons-for-elementor.php:842
+msgid "We recommend switching to Elementor for future use."
+msgstr ""
+
+#: includes/class-responsive-addons-for-elementor.php:843
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-responsive-addons-for-elementor.php:1018
 msgid "Loading"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:950
+#: includes/class-responsive-addons-for-elementor.php:1019
 msgid "Added"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:951
+#: includes/class-responsive-addons-for-elementor.php:1020
 #: traits/responsive-addons-for-elementor-products-compare.php:162
 msgid "Compare"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1042
+#: includes/class-responsive-addons-for-elementor.php:1111
 #. translators: Name of plugin and Elementor
 msgid "\"%1$s\" requires \"%2$s\" to be activated."
 msgstr ""
@@ -2196,364 +2199,363 @@ msgstr ""
 msgid "Responsive Addons for Elementor"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1044
-#: includes/class-responsive-addons-for-elementor.php:1060
-#: includes/class-responsive-addons-for-elementor.php:1078
+#: includes/class-responsive-addons-for-elementor.php:1113
+#: includes/class-responsive-addons-for-elementor.php:1129
+#: includes/class-responsive-addons-for-elementor.php:1147
 msgid "Elementor"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1047
+#: includes/class-responsive-addons-for-elementor.php:1116
 msgid "Activate Elementor Now"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1058
+#: includes/class-responsive-addons-for-elementor.php:1127
 #. translators: Name of plugin and Elementor
 msgid "\"%1$s\" requires \"%2$s\" to be installed."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1063
+#: includes/class-responsive-addons-for-elementor.php:1132
 msgid "Install Elementor Now"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1076
+#: includes/class-responsive-addons-for-elementor.php:1145
 #. translators: Name of plugin, Elementor and minimum elementor version
 msgid "\"%1$s\" requires \"%2$s\" version %3$s or greater."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1749
+#: includes/class-responsive-addons-for-elementor.php:1815
 msgid "Installing "
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1750
+#: includes/class-responsive-addons-for-elementor.php:1816
 msgid "Activating "
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1751
+#: includes/class-responsive-addons-for-elementor.php:1817
 msgid "Not connect. Verify Network."
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1752
+#: includes/class-responsive-addons-for-elementor.php:1818
 msgid "Requested page not found. [404]"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1753
+#: includes/class-responsive-addons-for-elementor.php:1819
 msgid "Internal Server Error [500]"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1754
+#: includes/class-responsive-addons-for-elementor.php:1820
 msgid "Requested JSON parse failed"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1755
+#: includes/class-responsive-addons-for-elementor.php:1821
 msgid "Time out error"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1756
+#: includes/class-responsive-addons-for-elementor.php:1822
 msgid "Ajax request aborted"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1757
+#: includes/class-responsive-addons-for-elementor.php:1823
 msgid "Uncaught Error"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1789
-#: includes/class-responsive-addons-for-elementor.php:1790
+#: includes/class-responsive-addons-for-elementor.php:1855
+#: includes/class-responsive-addons-for-elementor.php:1856
 msgid "REA"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1800
-#: includes/class-responsive-addons-for-elementor.php:1801
+#: includes/class-responsive-addons-for-elementor.php:1866
+#: includes/class-responsive-addons-for-elementor.php:1867
 msgid "Getting Started"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1818
+#: includes/class-responsive-addons-for-elementor.php:1884
 msgid "REA Settings"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:1819
+#: includes/class-responsive-addons-for-elementor.php:1885
 #: includes/settings/class-raelcrosssitecopypastecontrols.php:70
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-business-hour.php:267
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-flip-box.php:485
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:313
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-offcanvas.php:499
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-one-page-navigation.php:171
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-timeline.php:502
 msgid "Settings"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2283
+#: includes/class-responsive-addons-for-elementor.php:2345
 msgid "Responsive Elementor Add-Ons"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2284
+#: includes/class-responsive-addons-for-elementor.php:2346
 msgid "Elementor Add-Ons"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2799
+#: includes/class-responsive-addons-for-elementor.php:2861
 msgid "Rate the plugin"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2799
+#: includes/class-responsive-addons-for-elementor.php:2861
 msgid "Rate the plugin ★★★★★"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2965
+#: includes/class-responsive-addons-for-elementor.php:3027
 msgid "150+ "
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2966
+#: includes/class-responsive-addons-for-elementor.php:3028
 msgid "Elementor Templates"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2969
+#: includes/class-responsive-addons-for-elementor.php:3031
 msgid "500+ Elementor sections"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2970
+#: includes/class-responsive-addons-for-elementor.php:3032
 msgid "Supports Elementor & Gutenberg"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2971
+#: includes/class-responsive-addons-for-elementor.php:3033
 msgid "Powering 20,000+ Websites"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2972
+#: includes/class-responsive-addons-for-elementor.php:3034
 msgid "Access to 250+ Full Site Templates"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2976
+#: includes/class-responsive-addons-for-elementor.php:3038
 msgid "responsive-add-ons"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2977
+#: includes/class-responsive-addons-for-elementor.php:3039
 msgid "Install RST Plugin"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2982
+#: includes/class-responsive-addons-for-elementor.php:3044
 msgid "Activated RST Plugin"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2986
+#: includes/class-responsive-addons-for-elementor.php:3048
 msgid "Activate RST Plugin"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:2990
+#: includes/class-responsive-addons-for-elementor.php:3052
 msgid "Submit"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3053
+#: includes/class-responsive-addons-for-elementor.php:3115
 msgid "RST Plugin Activated"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3165
+#: includes/class-responsive-addons-for-elementor.php:3227
 msgid "ARABIC"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3166
+#: includes/class-responsive-addons-for-elementor.php:3228
 msgid "BASQUE"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3167
+#: includes/class-responsive-addons-for-elementor.php:3229
 msgid "BULGARIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3168
+#: includes/class-responsive-addons-for-elementor.php:3230
 msgid "BENGALI"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3169
+#: includes/class-responsive-addons-for-elementor.php:3231
 msgid "CATALAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3170
+#: includes/class-responsive-addons-for-elementor.php:3232
 msgid "CZECH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3171
+#: includes/class-responsive-addons-for-elementor.php:3233
 msgid "DANISH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3172
+#: includes/class-responsive-addons-for-elementor.php:3234
 msgid "GERMAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3173
+#: includes/class-responsive-addons-for-elementor.php:3235
 msgid "GREEK"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3174
+#: includes/class-responsive-addons-for-elementor.php:3236
 msgid "ENGLISH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3175
+#: includes/class-responsive-addons-for-elementor.php:3237
 msgid "ENGLISH (AUSTRALIAN)"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3176
+#: includes/class-responsive-addons-for-elementor.php:3238
 msgid "ENGLISH (GREAT BRITAIN)"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3177
+#: includes/class-responsive-addons-for-elementor.php:3239
 msgid "SPANISH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3178
+#: includes/class-responsive-addons-for-elementor.php:3240
 msgid "FARSI"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3179
+#: includes/class-responsive-addons-for-elementor.php:3241
 msgid "FINNISH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3180
+#: includes/class-responsive-addons-for-elementor.php:3242
 msgid "FILIPINO"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3181
+#: includes/class-responsive-addons-for-elementor.php:3243
 msgid "FRENCH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3182
+#: includes/class-responsive-addons-for-elementor.php:3244
 msgid "GALACIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3183
+#: includes/class-responsive-addons-for-elementor.php:3245
 msgid "GUJARATI"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3184
+#: includes/class-responsive-addons-for-elementor.php:3246
 msgid "HINDI"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3185
+#: includes/class-responsive-addons-for-elementor.php:3247
 msgid "CROATIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3186
+#: includes/class-responsive-addons-for-elementor.php:3248
 msgid "HUNGARIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3187
+#: includes/class-responsive-addons-for-elementor.php:3249
 msgid "INDONESIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3188
+#: includes/class-responsive-addons-for-elementor.php:3250
 msgid "ITALIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3189
+#: includes/class-responsive-addons-for-elementor.php:3251
 msgid "HEBREW"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3190
+#: includes/class-responsive-addons-for-elementor.php:3252
 msgid "JAPANESE"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3191
+#: includes/class-responsive-addons-for-elementor.php:3253
 msgid "KANNADA"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3192
+#: includes/class-responsive-addons-for-elementor.php:3254
 msgid "KOREAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3193
+#: includes/class-responsive-addons-for-elementor.php:3255
 msgid "LITHUANIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3194
+#: includes/class-responsive-addons-for-elementor.php:3256
 msgid "LATVIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3195
+#: includes/class-responsive-addons-for-elementor.php:3257
 msgid "MALAYALAM"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3196
+#: includes/class-responsive-addons-for-elementor.php:3258
 msgid "MARATHI"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3197
+#: includes/class-responsive-addons-for-elementor.php:3259
 msgid "DUTCH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3198
+#: includes/class-responsive-addons-for-elementor.php:3260
 msgid "NORWEGIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3199
+#: includes/class-responsive-addons-for-elementor.php:3261
 msgid "POLISH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3200
+#: includes/class-responsive-addons-for-elementor.php:3262
 msgid "PORTUGUESE"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3201
+#: includes/class-responsive-addons-for-elementor.php:3263
 msgid "PORTUGUESE (BRAZIL)"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3202
+#: includes/class-responsive-addons-for-elementor.php:3264
 msgid "PORTUGUESE (PORTUGAL)"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3203
+#: includes/class-responsive-addons-for-elementor.php:3265
 msgid "ROMANIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3204
+#: includes/class-responsive-addons-for-elementor.php:3266
 msgid "RUSSIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3205
+#: includes/class-responsive-addons-for-elementor.php:3267
 msgid "SLOVAK"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3206
+#: includes/class-responsive-addons-for-elementor.php:3268
 msgid "SLOVENIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3207
+#: includes/class-responsive-addons-for-elementor.php:3269
 msgid "SERBIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3208
+#: includes/class-responsive-addons-for-elementor.php:3270
 msgid "SWEDISH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3209
+#: includes/class-responsive-addons-for-elementor.php:3271
 msgid "TAGALOG"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3210
+#: includes/class-responsive-addons-for-elementor.php:3272
 msgid "TAMIL"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3211
+#: includes/class-responsive-addons-for-elementor.php:3273
 msgid "TELUGU"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3212
+#: includes/class-responsive-addons-for-elementor.php:3274
 msgid "THAI"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3213
+#: includes/class-responsive-addons-for-elementor.php:3275
 msgid "TURKISH"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3214
+#: includes/class-responsive-addons-for-elementor.php:3276
 msgid "UKRANIAN"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3215
+#: includes/class-responsive-addons-for-elementor.php:3277
 msgid "VIETNAMESE"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3216
+#: includes/class-responsive-addons-for-elementor.php:3278
 msgid "CHINESE (SIMPLIFIED)"
 msgstr ""
 
-#: includes/class-responsive-addons-for-elementor.php:3217
+#: includes/class-responsive-addons-for-elementor.php:3279
 msgid "CHINESE (TRADITIONAL)"
 msgstr ""
 
@@ -2932,15 +2934,15 @@ msgstr ""
 msgid "Enable Cross Site Copy Paste"
 msgstr ""
 
-#: includes/widgets-manager/class-responsive-addons-for-elementor-widgets-manager.php:400
+#: includes/widgets-manager/class-responsive-addons-for-elementor-widgets-manager.php:399
 msgid "RAE Archive"
 msgstr ""
 
-#: includes/widgets-manager/class-responsive-addons-for-elementor-widgets-manager.php:409
+#: includes/widgets-manager/class-responsive-addons-for-elementor-widgets-manager.php:408
 msgid "RAE Single"
 msgstr ""
 
-#: includes/widgets-manager/class-responsive-addons-for-elementor-widgets-manager.php:849
+#: includes/widgets-manager/class-responsive-addons-for-elementor-widgets-manager.php:845
 #: includes/widgets-manager/widgets/woocommerce/class-responsive-addons-for-elementor-menu-cart.php:100
 #: includes/widgets-manager/widgets/woocommerce/class-responsive-addons-for-elementor-menu-cart.php:101
 #: includes/widgets-manager/widgets/woocommerce/class-responsive-addons-for-elementor-menu-cart.php:102
@@ -3041,7 +3043,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:2408
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:175
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:665
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:225
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:567
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:229
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:1402
@@ -3217,7 +3218,6 @@ msgstr ""
 #: includes/widgets-manager/modules/query-control/controls/class-group-control-posts.php:74
 #: includes/widgets-manager/modules/query-control/controls/class-group-control-query.php:77
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-content-ticker.php:217
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:153
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-post-carousel.php:423
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-stacking-cards.php:67
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-sticky-video.php:188
@@ -3468,9 +3468,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:553
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:590
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:1454
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:224
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:269
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:329
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:193
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:457
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:549
@@ -3827,9 +3824,6 @@ msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-advanced-tabs.php:422
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:1350
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:220
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:226
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:823
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:563
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:568
 msgid "Caption"
@@ -3841,7 +3835,6 @@ msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-advanced-tabs.php:427
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-advanced-tabs.php:440
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:240
 msgid "Custom Caption"
 msgstr ""
 
@@ -3860,8 +3853,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-flip-box.php:396
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-icon-box.php:444
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:194
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:266
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:281
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:190
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-multi-button.php:320
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-price-box.php:945
@@ -3883,7 +3874,6 @@ msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-advanced-tabs.php:462
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:587
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:157
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:194
 msgid "Media File"
 msgstr ""
@@ -3892,7 +3882,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:330
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:417
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:530
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:270
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:195
 #: includes/widgets-manager/widgets/theme-builder/class-responsive-addons-for-elementor-theme-post-info.php:361
 msgid "Custom URL"
@@ -3980,7 +3969,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:521
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:888
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:1099
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:788
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:370
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:466
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:688
@@ -4479,7 +4467,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:3292
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:3575
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:3609
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:872
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:655
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:722
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:1135
@@ -4640,7 +4627,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:595
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:902
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:1138
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:725
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:715
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:950
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:2004
@@ -4799,7 +4785,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:3621
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:853
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:909
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:679
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:667
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:734
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:825
@@ -5122,8 +5107,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-feature-list.php:984
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-flip-box.php:597
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-flip-box.php:935
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:196
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:846
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:695
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:1213
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:1366
@@ -5861,8 +5844,6 @@ msgid "Enable Mouse Tilt"
 msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-banner.php:384
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:476
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:566
 msgid "Reverse"
 msgstr ""
 
@@ -6926,7 +6907,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-hotspot.php:737
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:1819
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-login-register.php:1944
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:638
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:400
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-offcanvas.php:591
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-offcanvas.php:996
@@ -6987,7 +6967,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-flip-box.php:1245
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-gf-styler.php:1312
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-logo-carousel.php:1021
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:898
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-one-page-navigation.php:421
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-portfolio.php:488
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-post-carousel.php:2644
@@ -7366,8 +7345,6 @@ msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-call-to-action.php:1385
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-flip-box.php:1395
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:494
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:630
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-media-carousel.php:608
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-nav-menu.php:233
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-nav-menu.php:254
@@ -7873,7 +7850,6 @@ msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-content-switcher.php:326
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-content-switcher.php:447
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:496
 #: includes/widgets-manager/widgets/woocommerce/class-responsive-addons-for-elementor-woo-checkout.php:1044
 msgid "Section"
 msgstr ""
@@ -8671,7 +8647,6 @@ msgid "Row"
 msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-data-table.php:326
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:495
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-team-member.php:1551
 msgid "Column"
 msgstr ""
@@ -10207,7 +10182,6 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-icon-box.php:746
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-icon-box.php:1348
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:1944
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:732
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-posts.php:478
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-posts.php:681
 #: includes/widgets-manager/widgets/theme-builder/class-responsive-addons-for-elementor-theme-archive-posts.php:397
@@ -10578,7 +10552,6 @@ msgid "On Image"
 msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-image-gallery.php:644
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:327
 msgid "On Hover"
 msgstr ""
 
@@ -11941,97 +11914,6 @@ msgstr ""
 msgid "Active Color"
 msgstr ""
 
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:53
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:145
-msgid "Lottie"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:158
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:167
-msgid "External URL"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:169
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:284
-msgid "Enter your URL"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:183
-msgid "Upload JSON File"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:321
-msgid "Trigger"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:326
-msgid "On Click"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:328
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-stacking-cards.php:851
-msgid "Scroll"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:394
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:587
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-sticky-video.php:315
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-video.php:217
-msgid "Loop"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:409
-msgid "Times"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:436
-msgid "Link Timeout"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:438
-msgid "Redirect to link after selected timeout"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:470
-msgid "On Hover Out"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:477
-msgid "Pause"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:489
-msgid "Hover Area"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:508
-msgid "Play Speed"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:536
-msgid "Start Point"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:551
-msgid "End Point"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:593
-msgid "Renderer"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:597
-msgid "SVG"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:598
-msgid "Canvas"
-msgstr ""
-
-#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-lottie.php:608
-msgid "Lazy Load"
-msgstr ""
-
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-mc-styler.php:55
 msgid "Mailchimp Styler"
 msgstr ""
@@ -12511,6 +12393,12 @@ msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:570
 msgid "This option lets you use a YouTube player that does not show a YouTube logo."
+msgstr ""
+
+#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:587
+#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-sticky-video.php:315
+#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-video.php:217
+msgid "Loop"
 msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-modal-popup.php:612
@@ -14705,6 +14593,10 @@ msgstr ""
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-stacking-cards.php:835
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-stacking-cards.php:906
 msgid "Rotation (deg)"
+msgstr ""
+
+#: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-stacking-cards.php:851
+msgid "Scroll"
 msgstr ""
 
 #: includes/widgets-manager/widgets/class-responsive-addons-for-elementor-stacking-cards.php:938

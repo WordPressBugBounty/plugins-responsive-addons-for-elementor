@@ -7,7 +7,7 @@ Tested up to: 7.0
 Elementor tested up to: 4.0
 Elementor Pro tested up to: 4.0
 Requires PHP: 5.6
-Stable tag: 2.2.3
+Stable tag: 2.2.4
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -135,8 +135,6 @@ Let’s get started with the widget list.
 1. <a href = "https://cyberchimps.com/responsive-addons-for-elementor/logo-carousel-widget/" >Logo Carousel</a> – Logo Carousel widget allows you to create a carousel of logos/images with different transition effects.
 
 1. <a href = "https://cyberchimps.com/responsive-addons-for-elementor/login-registration-form/" >Login / Register form</a> – The login / Register widget allows you to create a simple login/registration form for your website.
-
-1. <a href = "https://cyberchimps.com/responsive-addons-for-elementor/lottie/" >Lottie</a> – Lottie is a widget that allows you to add Lottie animations.
 
 1. <a href = "https://cyberchimps.com/responsive-addons-for-elementor/mailchimp-styler/" >MailChimp Styler</a> – Mailchimp Styler allows you to style your Mailchimp form with different customization options.
 
@@ -279,6 +277,8 @@ If you like Responsive Addons for Elementor, consider checking out our other Wor
 The Development Version of the Responsive Addons for Elementor plugin is located at [https://github.com/cyberchimps/responsive-addons-for-elementor](https://github.com/cyberchimps/responsive-addons-for-elementor)
 
 == Changelog ==
+= 2.2.4 - 30th November 2026 =
+- Improvement: Deprecated the Lottie Widget.
 
 = 2.2.3 - 28th October 2026 =
 - Fix: Theme Builder : Fixed the custom header width issue to ensure a proper full-width layout in the Theme Builder.
